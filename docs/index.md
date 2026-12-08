@@ -48,4 +48,4 @@ Testnet MVP. Contracts are not audited. Not insurance in the legal sense. Not of
 
 ## Contact
 
-founder@your-domain.com
+mafsc@proton.me
