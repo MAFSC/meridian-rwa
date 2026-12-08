@@ -1,3 +1,8 @@
+---
+layout: default
+title: Stylus status
+---
+
 # Stylus status
 
 Stylus activation is paused on Robinhood Chain testnet. Confirmed by the Arbitrum Foundation:
