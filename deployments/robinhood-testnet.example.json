@@ -1,0 +1,14 @@
+{
+  "chainId": 46630,
+  "network": "Robinhood Chain testnet",
+  "deployer": "",
+  "usdg": "",
+  "seniorVault": "",
+  "mezzVault": "",
+  "juniorVault": "",
+  "policyNFT": "",
+  "valuationOracle": "",
+  "underwriting": "",
+  "claims": "",
+  "stylusPricingEngine": ""
+}
