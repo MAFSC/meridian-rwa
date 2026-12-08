@@ -61,12 +61,15 @@ known unpatched vulnerabilities, defects known at issuance.
 premium = limit x base rate x tier multiplier x deductible multiplier x term
 ```
 
-| Tier | Score | Multiplier | Max limit | Typical deductible |
+| Tier | Score | Multiplier | Guideline limit | Typical deductible |
 |---|---|---|---|---|
 | A | 80-100 | 0.75x | 70% of valuation | 10% |
 | B | 60-79 | 1.0x | 50% of valuation | 15% |
 | C | 40-59 | 1.3x | 30% of valuation | 20% |
 | D | below 40 | declined | - | - |
+
+Guideline limits and typical deductibles are underwriting policy applied off-chain. On-chain the contracts enforce only product min/max limits and the deductible chosen at issuance.
+
 
 Deductible is chosen at issuance and is not enforced by tier; higher deductible lowers the premium. Multiplier: 5% -> 1.0, 10% -> 0.8, 15% -> 0.7, 20% -> 0.6, 25% -> 0.5.
 Minimum premium is $25,000.
