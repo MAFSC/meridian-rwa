@@ -25,7 +25,7 @@ KYC, a 2-of-3 officer approval and a timelock.
 Robinhood Chain testnet, chainId 46630, gas in ETH. Full address book:
 `deployments/robinhood-testnet.json`.
 
-Twelve contracts are deployed. Three policies were issued. One claim was executed on a
+Ten active contracts are deployed; two earlier claim contracts (v1 and v2) remain on chain but are inactive. Three policies were issued. One claim was executed on a
 local fork: $1.2M gross loss, 25% deductible, 10% co-insurance, $630,000 paid out.
 
 | Contract | Address |
@@ -61,14 +61,14 @@ known unpatched vulnerabilities, defects known at issuance.
 premium = limit x base rate x tier multiplier x deductible multiplier x term
 ```
 
-| Tier | Score | Multiplier | Max limit | Deductible |
+| Tier | Score | Multiplier | Max limit | Typical deductible |
 |---|---|---|---|---|
 | A | 80-100 | 0.75x | 70% of valuation | 10% |
 | B | 60-79 | 1.0x | 50% of valuation | 15% |
 | C | 40-59 | 1.3x | 30% of valuation | 20% |
 | D | below 40 | declined | - | - |
 
-Deductible multiplier: 5% -> 1.0, 10% -> 0.8, 15% -> 0.7, 20% -> 0.6, 25% -> 0.5.
+Deductible is chosen at issuance and is not enforced by tier; higher deductible lowers the premium. Multiplier: 5% -> 1.0, 10% -> 0.8, 15% -> 0.7, 20% -> 0.6, 25% -> 0.5.
 Minimum premium is $25,000.
 
 ## Claims
