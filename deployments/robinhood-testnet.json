@@ -1,0 +1,19 @@
+{
+  "chainId": 46630,
+  "network": "Robinhood Chain testnet",
+  "deployer": "0xCc5640D6b3C13b7e21dfcb50db1752bF9c19F43b",
+  "usdg": "0x049c02cc9893Bc09e897256575C3AD0Ba5AAA1aF",
+  "seniorVault": "0xA173C79b06aE502907ea8B02CFfbD4D56EF7D67E",
+  "mezzVault": "0xB99b204BE8a93a6BBBE1D99e262d8748a2146928",
+  "juniorVault": "0x8785F70c494713898D0a6212Fd5dad8377920520",
+  "policyNFT": "0xA3396F1B4accCde7f148963A741d87527899BaD3",
+  "valuationOracle": "0x35B8c596C03bB2c5b99c300E57E4dA7DFcBf6aea",
+  "underwriting": "0x2F4d6B9d58cca35FcD5Db1a250DC360a15eB6997",
+  "pricingEngine": "0xe28e35440416966812aB005EfF0943a3b4AaaE3c",
+  "kyc": "0xBe9861a0EEA1A414F7deFc51c978C49552Bd6AeA",
+  "claims": "0xa3fd0D6f34Df255df34176DaCf6993d86AA3E0CD",
+  "claimsV2": "0xf3185e036e9f2253dA72d2f73e4CE53625BBED01",
+  "claimsV3": "0x0FC9D2b1c6EaaEF12750867BD014Bd7BC3828D18",
+  "stylusPricingEngine": "",
+  "notes": "ClaimsV3 is the active payout controller and PolicyNFT manager. KYC registry attests deployer as CEO."
+}
